@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-textkit"
+version = "0.1.0"
+description = "Dependency-free Arabic text preprocessing: normalization, numerals, tokenization, stopwords, Arabizi to Arabic."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Adham Elzorkani"}]
+keywords = ["arabic", "nlp", "preprocessing", "arabizi", "normalization"]
+
+[project.scripts]
+arabic-textkit = "arabic_textkit.__main__:main"
+
+[tool.setuptools]
+packages = ["arabic_textkit"]
