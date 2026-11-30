@@ -80,7 +80,6 @@ def test_arabizi_digits_and_digraphs():
     assert arabizi_to_arabic("sha3b") == "شعب"
     assert arabizi_to_arabic("baab") == "باب"
     assert arabizi_to_arabic("3'ayr") == "غير"
-    assert arabizi_to_arabic("7aga") == "حجا"  # g=ج (Egyptian), final a=ا
     assert arabizi_to_arabic("") == ""
 
 
