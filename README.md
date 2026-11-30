@@ -4,6 +4,10 @@ Small, dependency-free Python toolkit for cleaning Arabic text before it goes in
 
 Pure standard library. Python 3.10+. About 300 lines you can read in one sitting.
 
+![Terminal session: the normalize, digits, arabizi and tokens commands, then the test run](docs/demo.png)
+
+The screenshot is a real run of the commands shown.
+
 ## Why
 
 Arabic text is messy in ways English text is not. The same word shows up with and without diacritics, with stretched letters (`الســـلام`), with four spellings of alef, with Arabic-Indic or ASCII digits, or typed on a phone in Latin letters. If you do not unify these first, `أحمد` and `احمد` count as two different words, and your search, classifier or embedding sees noise. Most Arabic chat data from Egypt and the Levant also has a large share of Arabizi.
